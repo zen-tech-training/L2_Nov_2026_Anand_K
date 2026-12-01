@@ -1,0 +1,1 @@
+Generative AI (Gen AI) is a type of artificial intelligence that creates original content—such as text, images, audio, video, and computer code—in response to user prompts. Instead of just analyzing or categorizing existing data, it learns complex patterns and synthesizes entirely new material.
